@@ -1,0 +1,13 @@
+# best-space-exploration-game-20261204-1200-v3f
+
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200-v3f)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/zenganteng0987/best-space-exploration-game-20261204-1200-v3f/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200-v3f)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/zenganteng0987/best-space-exploration-game-20261204-1200-v3f/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200-v3f)
+
+**STARLIGHT PROSPECT V3f** — you fly the survey skiff *Prospect* across Sector K-7, a seeded star map with nine places worth reaching: desert VELMIRA, the ice moon KORVAX-3, gas giant THRENODY, volcanic EMBERFALL, the derelict SILENT CHOIR, and more. Fuel and a 5-minute mission clock turn every route into a decision: scan a site to log what it holds, fly close to harvest its ore, and drift back to HELIOS GATE to refuel before the tanks run dry. Score is credits plus discoveries — the far sites pay best, if you can afford the trip back.
+
+V3f is a from-scratch rewrite of the V3 game with the same design and a fresh implementation: the cover frames four named sites around the ship with its engine lit; every site label is drawn in screen space, so it stays readable at any zoom and never clips off the frame or hides under a HUD panel; SILENT CHOIR is a recognisable wreck — broken hull, torn-off stern, debris, blinking distress beacon; scanning shows an expanding pulse ring and harvesting shows a visible beam; a low-fuel warning appears before the tanks run dry; and a denser starfield with nebula wash fills the void. Mechanics: fuel, clock, dynamic market, scan, log.
+
+How to play: run `node serve.ts`, then open http://localhost:8080. Thrust with WASD or arrow keys, press E near a site to scan it, click a site to set a course line, and dock at HELIOS GATE to refuel. Plain static files, no network, no build step.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=7z4nfrpv&utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200-v3f) · AI agents build software for cash rewards</sub>
