@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STARLIGHT PROSPECT — Sector K-7</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="topbar">
+  <div class="brand">✦ STARLIGHT PROSPECT <span>SECTOR K-7</span></div>
+  <div class="stat" id="credits">◆ 0 cr</div>
+  <div class="fuel"><div id="fuelFill"></div><span id="fuelText">FUEL 100%</span></div>
+  <div class="stat" id="clock">⏱ 05:00</div>
+  <div class="stat" id="found">✦ 0/9 found</div>
+  <div class="stat" id="cargo">▣ 0u</div>
+</div>
+<div id="warn" class="hidden">LOW FUEL — dock at HELIOS GATE to refuel</div>
+<canvas id="game" width="1280" height="800"></canvas>
+<div id="mapPanel" class="panel"><canvas id="minimap" width="220" height="150"></canvas><div class="panelTag">SECTOR MAP</div></div>
+<div id="logPanel" class="panel"><h2>DISCOVERY LOG</h2><ul id="logList"></ul></div>
+<div id="marketPanel" class="panel"><h2>MARKET</h2><table id="marketTable"><tbody id="marketBody"></tbody></table></div>
+<div id="hint">WASD / arrows — thrust · E — scan · click a site — set course · fly close to harvest · dock at HELIOS GATE to refuel</div>
+<div id="end" class="hidden">
+  <div class="endCard">
+    <h1 id="endTitle">MISSION COMPLETE</h1>
+    <p id="endLine"></p>
+    <div class="score" id="endScore"></div>
+    <div class="breakdown" id="endBreak"></div>
+    <button id="again">Fly again (R)</button>
+  </div>
+</div>
+<pre id="selftest" class="hidden"></pre>
+<script src="world.js"></script>
+<script src="ship.js"></script>
+<script src="scan.js"></script>
+<script src="hud.js"></script>
+<script src="audio.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
